@@ -42,3 +42,4 @@ Welcome to the adfmp1h21-iq wiki!
 
 ## Макет
 Подробно по ссылке: https://www.figma.com/file/UkbN7xhJrznJKFQBO84va1/ADFMP?node-id=0%3A1
+![Макет ](https://github.com/moevm/adfmp1h21-iq/blob/main/Use%20case/MaketUI.PNG)
