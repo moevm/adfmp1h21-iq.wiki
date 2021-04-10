@@ -21,6 +21,7 @@
 |------|-------------|----------|-------|-------------|-------|-------|
 | 25 | 1 | 1 | 0 | 10 | 1 | 38 |
 
+![Training](https://github.com/moevm/adfmp1h21-iq/blob/main/docs/UI_complexity/training.png)
 
 2. Test
 
@@ -28,14 +29,21 @@
 |------|-------------|----------|-------|-------------|-------|-------|
 | 14 | 1 | 1 | 0 | 10 | 1 | 27 |
 
+![Test](https://github.com/moevm/adfmp1h21-iq/blob/main/docs/UI_complexity/test.png)
+
 3. Result history
 
 | Клик | Долгий клик | Ожидание | Свайп | Выбор | Ввод текста | Всего |
 |------|-------------|----------|-------|-------------|-------|-------|
 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 
+![Result history](https://github.com/moevm/adfmp1h21-iq/blob/main/docs/UI_complexity/result%20history.PNG)
+
+
 4. About
 
 | Клик | Долгий клик | Ожидание | Свайп | Выбор | Ввод текста | Всего |
 |------|-------------|----------|-------|-------------|-------|-------|
 | 2 | 0 | 0 | 0 | 0 | 1 | 3 |
+
+![Training](https://github.com/moevm/adfmp1h21-iq/blob/main/docs/UI_complexity/about.PNG)
